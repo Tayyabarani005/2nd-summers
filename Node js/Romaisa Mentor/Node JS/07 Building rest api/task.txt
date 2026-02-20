@@ -1,0 +1,10 @@
+RSET API -JSON
+GET /api/users -List all users
+GET /api/users/1 -Get user by ID 1
+Dynamic Path variables
+/api/users/:id
+id->variable
+GET /api/users/2 -Get user by ID 2
+POST /api/users -Create a new user
+PATCH /api/user/ID -Update the user id
+DELETE /api/users/id -Delete the user with id 1
